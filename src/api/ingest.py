@@ -84,7 +84,8 @@ def main():
     vector_store = QdrantVectorStore.from_documents(
         documents=docs,
         embedding=embeddings,
-        collection_name="rag2",
+        collection_name="rag2
+        ",
         url=os.getenv("QDRANT_URL"),        # ← use 'url', not 'client'
         api_key=os.getenv("QDRANT_API_KEY"),  # ← use 'api_key'
         force_recreate=True,
